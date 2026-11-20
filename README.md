@@ -1,5 +1,7 @@
 # Brokkr
 
+<img src="icons/png/brokkr-256.png" alt="Brokkr's icon" width="128" align="right">
+
 **Brokkr is a cruncher for Commodore 64 programs.** It packs a program into a self-extracting PRG that loads, decrunches
 itself and starts, or into crunched data that your own program decrunches, and it packs files straight on a D64 disk
 image. By default it writes the stream format of Exomizer 3, so every decruncher written for Exomizer reads its files,
@@ -403,6 +405,13 @@ they are installed, at the paths in the environment variables `EXOMIZER`, `KICKA
 its `desfx` a Brokkr self-extracting file; Kick Assembler assembles the decruncher sources to the same bytes as
 Brokkr's assembler; VICE's `c1541` reads the disks Brokkr writes. The decrunchers for your own code decrunch `mem`
 files in the emulated C64, in every format, the fast one's in fewer cycles than Exomizer's format takes.
+
+## Icon
+
+`icons/` holds Brokkr's icon in the sizes and formats programs ask for: PNGs from 16 to 1024 pixels (`icons/png/`),
+`brokkr.ico` for Windows (16 to 256 pixels in one file) and `brokkr.icns` for macOS (16 to 1024 pixels, on Apple's grid
+with its margin and shadow). From 16 to 48 pixels it shows the middle of the icon, Mjölnir on its rings, so that the
+hammer can still be seen.
 
 ## Licence
 
